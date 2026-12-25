@@ -1,11 +1,10 @@
-# Dera Ghazi Khan Weather Dashboard (2015-2025)
-
 An interactive dashboard built with Python and Streamlit to explore 11 years of daily weather in Dera Ghazi Khan, Punjab, Pakistan.
 
 **Author:** Muhammad Usman
 **Course:** Exploratory Data Analysis | **Instructor:** Ali Hassan Sherazi
 
-**Live dashboard:** (paste your AWS link here after deployment)
+**Live dashboard:** https://container-service-1.x3pjs78nzy5tc.ap-southeast-2.cs.amazonlightsail.com/
+
 
 ## Dataset
 
@@ -16,7 +15,7 @@ An interactive dashboard built with Python and Streamlit to explore 11 years of 
 
 - Location: latitude 30.05, longitude 70.64
 - Period: 1 Jan 2015 to 31 Dec 2025 (4,018 days)
-- Original files are in `data/` with their downloaded names. The cleaned file is `data/dgkhan_clean.csv` (4,018 rows, 26 columns).
+- Original files, saved from the two APIs, are in `data/`. The cleaned file is `data/dgkhan_clean.csv` (4,018 rows, 26 columns).
 
 ## Data cleaning (Pandas)
 
@@ -70,5 +69,3 @@ requirements.txt libraries
 5. **Temperature and humidity:** the correlation is almost zero (-0.03). Hot months include both dry pre-monsoon days and humid monsoon days, so the two cancel out in a single number. The scatter plot coloured by season shows this better.
 
 ## Credits
-
-Weather data: Open-Meteo.com (CC BY 4.0) and NASA POWER.
